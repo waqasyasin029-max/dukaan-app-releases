@@ -1,6 +1,6 @@
 {
-  "build": 14,
-  "version": "1.5.1",
-  "notes": "Same layout on every phone: text no longer grows with the phone's font size.\nNothing hides under the phone's bottom buttons any more.\nPhoto crop screen: close and tick buttons are now below the status bar.",
+  "build": 16,
+  "version": "1.6.0",
+  "notes": "For any shop: pick your shop type at setup, your own categories, units (kg, liter, meter...).\nReady item lists for each shop type; set prices one by one with a photo.\nPayment: Cash first, type what the customer gave and see how much to give back. Short amount can go to udhaar.\nHome: 2 columns with bigger photos, calculator button, Set price badges.\nScan list: swipe an item left for Details or Remove; details show cost and profit.\nTry a demo shop, and a \"ching\" when a bill is saved.",
   "apk": "dukaan-hisaab.apk"
 }
